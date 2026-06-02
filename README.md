@@ -8,9 +8,7 @@ Sou uma pessoa curiosa, gosto de aprender coisas novas e estou sempre procurando
 
 - O que estou aprendendo 
 
-- HTML
-- CSS
-- JavaScript
+- Portugol
 - Git
 - GitHub
 
